@@ -1,3 +1,6 @@
+This guide explains how to migrate from the old Lavaplayer based client to the new plain Kotlin client.
+
+
 **Everything except legacy support has been moved to `dev.kord.extensions.lavalink`**
 
 # Replacements:
