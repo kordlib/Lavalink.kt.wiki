@@ -3,14 +3,14 @@
 # Replacements:
 ## Builder:
 ```kotlin
-Kord.lavalink {
+kord.lavalink {
   autoReconnect = false 
 }
 ```
 
 becomes
 ```kotlin
-Kord.lavakord{
+kord.lavakord {
   link {
     autoReconnect = false 
   }
